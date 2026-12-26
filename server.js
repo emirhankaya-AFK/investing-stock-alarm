@@ -128,8 +128,6 @@ app.get('/api/scan', async (req, res) => {
   });
 });
 
-const DB_PATH = path.join(__dirname, 'data', 'db.json');
-
 // Global high-priority stocks directory (Turkey, US, Germany)
 const GLOBAL_STOCKS_DATABASE = [
   // --- TURKEY (Borsa Istanbul - BIST) ---
